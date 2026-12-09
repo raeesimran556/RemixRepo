@@ -1,9 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/server';
 import { z } from 'zod';
 
-/**
- * Register Repomix-related prompts to the MCP server
- */
+//raees
 export const registerPackRemoteRepositoryPrompt = (mcpServer: McpServer) => {
   // Pack Remote Repository Prompt
   mcpServer.registerPrompt(
